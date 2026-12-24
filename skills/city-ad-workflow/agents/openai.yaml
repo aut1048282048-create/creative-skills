@@ -1,0 +1,4 @@
+interface:
+  display_name: "城建广告制作"
+  short_description: "从居民冲突写到实机操作，衔接分镜、素材清单与成片验收"
+  default_prompt: "$city-ad-workflow 把早高峰堵车做成一条 30 秒城建广告，给我两种开头、共用的玩法段和逐镜剪辑单。"

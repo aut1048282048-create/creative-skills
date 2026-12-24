@@ -1,0 +1,4 @@
+interface:
+  display_name: "AE 分层模板"
+  short_description: "按参考片拆出可换素材的预合成，分别验收单个替换和整组替换"
+  default_prompt: "$ae-layered-template 按参考片设计 AE 分层模板，列明单独换一个角色和全局换图的操作。"

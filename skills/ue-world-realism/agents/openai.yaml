@@ -1,0 +1,4 @@
+interface:
+  display_name: "UE 漫游场景写实"
+  short_description: "沿实际漫游路线核对三维资产、材质、光影、碰撞和渲染表现"
+  default_prompt: "$ue-world-realism 沿已有漫游路线列出场景写实改进方案，并给出同机位验收方法。"

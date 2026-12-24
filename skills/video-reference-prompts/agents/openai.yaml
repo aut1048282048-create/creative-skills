@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考片分段提示词"
+  short_description: "按原片动作拆段，列出完整原图名、用途和可单独复制的提示词"
+  default_prompt: "$video-reference-prompts 把参考片按动作拆段，每段附原片起止时间、完整图名和独立的提示词。"

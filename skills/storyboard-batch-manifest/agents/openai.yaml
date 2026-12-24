@@ -1,0 +1,4 @@
+interface:
+  display_name: "分镜批量出图清单"
+  short_description: "按视频和原帧整理映格导入表，检查图片顺序、重号与遗漏"
+  default_prompt: "$storyboard-batch-manifest 按视频分组生成映格 CSV 和原帧对照表，检查空行、重号和漏图。"

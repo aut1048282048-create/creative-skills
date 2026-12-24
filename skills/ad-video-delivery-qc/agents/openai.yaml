@@ -1,0 +1,4 @@
+interface:
+  display_name: "广告成片质检"
+  short_description: "核对横竖版的掉帧、完整后贴、全程角标和音画同步，标出返修时间码"
+  default_prompt: "$ad-video-delivery-qc 对照原后贴检查这批横竖版，列出缺帧、角标和音画同步问题。"

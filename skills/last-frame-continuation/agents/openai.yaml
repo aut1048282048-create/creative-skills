@@ -1,0 +1,4 @@
+interface:
+  display_name: "末帧续拍"
+  short_description: "选择上一段可用尾帧，延续主体动作与镜头速度并检查接缝"
+  default_prompt: "$last-frame-continuation 根据上一段的实际尾帧续写 5 秒，列出接点和需要延续的动作。"

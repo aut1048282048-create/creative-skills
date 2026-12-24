@@ -1,0 +1,4 @@
+interface:
+  display_name: "城建视频命名与预审"
+  short_description: "依据实片选两级标签，定位项目用词，分别整理两家广告平台的预审意见"
+  default_prompt: "$city-video-naming 先给这批视频出命名预览表，附用词时间码和两平台预审意见，保留原名。"

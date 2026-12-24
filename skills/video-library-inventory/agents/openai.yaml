@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频素材库盘点"
+  short_description: "按实片整理可用片段、主题和开场，区分完全重复与近似版本"
+  default_prompt: "$video-library-inventory 整理素材目录，按主题列出钩子、反转时间码和重复组，保留所有原片。"
